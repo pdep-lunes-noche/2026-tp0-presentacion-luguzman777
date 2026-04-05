@@ -3,3 +3,12 @@
 ## **Trabajo Practico 0**
 
 ### Presentacion personal
+
+Buenas, mi nombre es *Lucas Juan Guzmán* y mi legajo es: **213.777-0**.
+
+Para añadir relleno y practicar la sintaxis de Markdown a continuacion voy a listar brevemente algunas cosas que me gustan.
+
+##### Me gusta:
+- Programar y la edicion de video.
+- El helado de limón y dulce de leche.
+- La saga *Half-life*.
