@@ -6,6 +6,8 @@
 
 Buenas, mi nombre es *Lucas Juan Guzmán* y mi legajo es: **213.777-0**.
 
+![Foto personal](FotoPersonal.png)
+
 Para añadir relleno y practicar la sintaxis de Markdown a continuacion voy a listar brevemente algunas cosas que me gustan.
 
 ##### Me gusta:
